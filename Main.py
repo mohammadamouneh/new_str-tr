@@ -21,7 +21,7 @@ import json
 
 import pandas as pd
 import numpy as np
-from dotenv import load_dotenv
+#from dotenv import load_dotenv
 
 # Third-party libs
 try:
@@ -390,7 +390,7 @@ class LiveTradeWorker(QThread):
         """Setup Binance exchange connection"""
         try:
             # Load API keys from .env file
-            load_dotenv()
+            #load_dotenv()
             
             if self.trading_mode == TradingMode.LIVE:
                 api_key = os.getenv('BINANCE_API_KEY')
@@ -1168,4 +1168,5 @@ if __name__ == '__main__':
     window.show()
     
     # Run application
+
     sys.exit(app.exec_())
